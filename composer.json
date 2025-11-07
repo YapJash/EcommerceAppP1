@@ -1,0 +1,8 @@
+{
+    "require-dev": {
+        "laravel/breeze": "^2.3"
+    },
+    "require": {
+        "anhskohbo/no-captcha": "^3.7"
+    }
+}
